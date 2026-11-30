@@ -1,0 +1,39 @@
+site_name: lab-document — Tài liệu Diátaxis và Docs-as-Code
+# URL dự kiến theo owner/repository; GitHub Pages chưa được bật.
+site_url: https://cat-from-moon.github.io/lab-document/
+repo_url: https://github.com/cat-from-moon/lab-document
+repo_name: cat-from-moon/lab-document
+
+theme:
+  name: material
+  language: vi
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Chuyển sang giao diện tối
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Chuyển sang giao diện sáng
+  features:
+    - navigation.tabs
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Trang chủ: index.md
+  - Tutorials:
+      - Tạo website tài liệu: tutorials/getting-started.md
+  - How-To Guides:
+      - Thêm trang tài liệu: how-to/add-doc-page.md
+  - Technical Reference:
+      - Tham chiếu repository: reference/repository-reference.md
+  - Explanation:
+      - Diátaxis và Docs-as-Code: explanation/diataxis-docs-as-code.md
+      - Tình huống thực hành: explanation/documentation-practices.md

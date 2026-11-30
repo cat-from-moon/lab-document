@@ -1,7 +1,7 @@
 # Changelog
 
 Các thay đổi đáng chú ý của repository được ghi nhận tại đây. Định dạng
-dựa trên [Keep a Changelog](https://keepachangelog.com/vi/1.0.0/).
+dựa trên [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 

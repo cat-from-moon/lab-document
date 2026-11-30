@@ -22,7 +22,7 @@ mkdocs serve
 ```
 
 Mở địa chỉ local mà MkDocs in ra (mặc định
-`http://127.0.0.1:8000/`) để xem trang chủ và điều hướng tài liệu.
+`http://127.0.0.1:8000/lab-document/`) để xem trang chủ và điều hướng tài liệu.
 
 ## Cài đặt
 
