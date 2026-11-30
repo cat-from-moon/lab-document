@@ -1,6 +1,7 @@
 # lab-document
 
 [![Documentation CI][ci-badge]][ci-workflow]
+[![License][license-badge]](LICENSE)
 
 Tài liệu học tập về cách tổ chức và tự động hóa tài liệu nguồn mở theo
 Diátaxis và Docs-as-Code. Repository hiện không chứa ứng dụng, thư viện
@@ -41,10 +42,9 @@ kiến sau khi maintainer bật Pages:
 
 ## License & Contributing
 
-Repository hiện chưa có tệp LICENSE hoặc thông tin giấy phép được xác nhận.
-Không suy đoán giấy phép; maintainer cần chọn và bổ sung giấy phép trước khi
-công bố điều khoản sử dụng. Xem [CONTRIBUTING.md](CONTRIBUTING.md) để biết
-cách đề xuất thay đổi.
+Repository được phát hành theo [MIT License](LICENSE). Xem
+[CONTRIBUTING.md](CONTRIBUTING.md) để biết cách đề xuất thay đổi.
 
 [ci-badge]: https://github.com/cat-from-moon/lab-document/actions/workflows/docs-ci.yml/badge.svg?branch=main
 [ci-workflow]: https://github.com/cat-from-moon/lab-document/actions/workflows/docs-ci.yml
+[license-badge]: https://img.shields.io/github/license/cat-from-moon/lab-document
