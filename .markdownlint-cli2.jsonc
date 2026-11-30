@@ -1,0 +1,10 @@
+{
+  "config": {
+    "MD013": {
+      "tables": false
+    },
+    "MD060": {
+      "style": "compact"
+    }
+  }
+}
