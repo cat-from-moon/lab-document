@@ -2,9 +2,7 @@
 
 [Documentation CI][ci-workflow]
 [![License][license-badge]](LICENSE)
-[ci-badge]: https://github.com/cat-from-moon/lab-document/actions/workflows/docs-ci.yml/badge.svg?branch=main
-[ci-workflow]: https://github.com/cat-from-moon/lab-document/actions/workflows/docs-ci.yml
-[license-badge]: https://img.shields.io/github/license/cat-from-moon/lab-document
+
 
 
 Tài liệu học tập về cách tổ chức và tự động hóa tài liệu nguồn mở theo
@@ -49,3 +47,6 @@ kiến sau khi maintainer bật Pages:
 Repository được phát hành theo [MIT License](LICENSE). Xem
 [CONTRIBUTING.md](CONTRIBUTING.md) để biết cách đề xuất thay đổi.
 
+[ci-badge]: https://github.com/cat-from-moon/lab-document/actions/workflows/docs-ci.yml/badge.svg?branch=main
+[ci-workflow]: https://github.com/cat-from-moon/lab-document/actions/workflows/docs-ci.yml
+[license-badge]: https://img.shields.io/github/license/cat-from-moon/lab-document
