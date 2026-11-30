@@ -1,9 +1,7 @@
-# lab-document
+# 🚀 lab-document: Tài liệu Diátaxis và Docs-as-Code
 
-[Documentation CI][ci-workflow]
+[![CI Status][ci-badge]][ci-workflow]
 [![License][license-badge]](LICENSE)
-
-
 
 Tài liệu học tập về cách tổ chức và tự động hóa tài liệu nguồn mở theo
 Diátaxis và Docs-as-Code. Repository hiện không chứa ứng dụng, thư viện
